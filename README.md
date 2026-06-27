@@ -30,7 +30,7 @@ Add to `~/.claude/settings.json`:
   "alan-skill": {
     "source": {
       "source": "github",
-      "repo": "achou_zuora/alan-skill",
+      "repo": "thinkthink09/my-ai-skills",
       "ref": "main"
     }
   }
